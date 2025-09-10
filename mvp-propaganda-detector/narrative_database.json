@@ -1,0 +1,647 @@
+[
+  {
+    "id": "election_fraud_001",
+    "category": "election_fraud",
+    "canonical_text": "Dominion voting machines were programmed to flip votes from Trump to Biden",
+    "variations": [
+      "Dominion machines switched votes",
+      "Voting machines flipped ballots",
+      "Electronic voting fraud through Dominion systems",
+      "Dominion software changed vote totals"
+    ],
+    "first_detected": "2020-11-04",
+    "key_entities": ["Dominion", "voting machines", "vote flipping", "election fraud"],
+    "evidence_against": "Multiple hand recounts in Georgia, Arizona matched machine totals exactly. No evidence of vote switching found in audits.",
+    "source_analysis": "Originated from Gateway Pundit and social media, amplified by political figures without evidence"
+  },
+  {
+    "id": "vaccine_microchip_001", 
+    "category": "health_misinformation",
+    "canonical_text": "COVID-19 vaccines contain microchips for government tracking and population control",
+    "variations": [
+      "Vaccines have tracking chips",
+      "Bill Gates microchip conspiracy",
+      "COVID shots contain nanochips",
+      "Vaccination for population surveillance"
+    ],
+    "first_detected": "2020-05-01",
+    "key_entities": ["COVID vaccine", "microchip", "tracking", "Bill Gates", "population control"],
+    "evidence_against": "Vaccine ingredients are publicly available. Microchips would be visible on MRI scans. No tracking devices found in analysis.",
+    "source_analysis": "Spread through conspiracy theory networks, no credible medical source"
+  },
+  {
+    "id": "climate_hoax_001",
+    "category": "climate_denial", 
+    "canonical_text": "Climate change is a hoax created by China to damage American manufacturing",
+    "variations": [
+      "Global warming is fake",
+      "Climate change hoax by China", 
+      "Weather manipulation conspiracy",
+      "Climate science is fraudulent"
+    ],
+    "first_detected": "2012-11-06",
+    "key_entities": ["climate change", "hoax", "China", "manufacturing", "global warming"],
+    "evidence_against": "97% scientific consensus on human-caused climate change. Decades of peer-reviewed research from global institutions.",
+    "source_analysis": "Promoted by fossil fuel industry and political figures, contradicts scientific consensus"
+  },
+  {
+    "id": "antifa_blm_001",
+    "category": "political_manipulation",
+    "canonical_text": "Antifa and BLM are terrorist organizations funded by George Soros to destroy America",
+    "variations": [
+      "Soros funds Antifa violence",
+      "BLM terrorist organization", 
+      "Antifa domestic terrorists",
+      "George Soros paying protesters"
+    ],
+    "first_detected": "2017-08-01",
+    "key_entities": ["Antifa", "BLM", "George Soros", "terrorist", "funding"],
+    "evidence_against": "No evidence of centralized Soros funding. FBI does not classify BLM as terrorist organization.",
+    "source_analysis": "Spread through right-wing media and social networks, lacks evidence"
+  },
+  {
+    "id": "vaccine_deaths_001",
+    "category": "health_misinformation", 
+    "canonical_text": "COVID vaccines are causing mass deaths and the government is covering it up",
+    "variations": [
+      "Vaccine death cover-up",
+      "VAERS shows vaccine deaths",
+      "COVID shots killing people",
+      "Vaccine mortality hidden"
+    ],
+    "first_detected": "2021-02-01",
+    "key_entities": ["COVID vaccine", "deaths", "VAERS", "cover-up", "mortality"],
+    "evidence_against": "VAERS data is unverified reports. CDC studies show vaccines are safe. Death rates correlate with age, not vaccination.",
+    "source_analysis": "Misinterprets VAERS data, spread by anti-vaccine activists"
+  },
+  {
+    "id": "pizzagate_001",
+    "category": "conspiracy_theory",
+    "canonical_text": "Democratic politicians run a child trafficking ring from a pizza restaurant basement",
+    "variations": [
+      "Pizzagate child trafficking",
+      "Democrat pedophile ring",
+      "Comet Ping Pong conspiracy", 
+      "Hillary Clinton pedophile network"
+    ],
+    "first_detected": "2016-10-30",
+    "key_entities": ["pizzagate", "child trafficking", "Democrats", "Comet Ping Pong", "pedophile ring"],
+    "evidence_against": "No basement exists at Comet Ping Pong. FBI found no evidence. Debunked by multiple investigations.",
+    "source_analysis": "Originated from 4chan, spread via social media without evidence"
+  },
+  {
+    "id": "deep_state_001",
+    "category": "political_manipulation",
+    "canonical_text": "A secret deep state shadow government is working to undermine elected officials",
+    "variations": [
+      "Deep state coup attempt",
+      "Shadow government conspiracy",
+      "Administrative state rebellion",
+      "Unelected bureaucrats controlling government"
+    ],
+    "first_detected": "2017-01-01",
+    "key_entities": ["deep state", "shadow government", "bureaucrats", "coup", "conspiracy"],
+    "evidence_against": "Normal government operations follow constitutional processes. Career civil servants serve under legal authority.",
+    "source_analysis": "Political rhetoric used to explain policy disagreements, lacks evidence"
+  },
+  {
+    "id": "5g_coronavirus_001",
+    "category": "health_misinformation",
+    "canonical_text": "5G cell towers spread coronavirus and weaken immune systems",
+    "variations": [
+      "5G causes COVID-19",
+      "Cell towers spread virus",
+      "5G radiation coronavirus",
+      "Wireless technology pandemic"
+    ],
+    "first_detected": "2020-03-01", 
+    "key_entities": ["5G", "coronavirus", "cell towers", "radiation", "immune system"],
+    "evidence_against": "Viruses cannot spread through radio waves. COVID-19 spread in areas without 5G. WHO confirms no link.",
+    "source_analysis": "Spread through conspiracy theory networks, scientifically impossible"
+  },
+  {
+    "id": "stolen_election_001",
+    "category": "election_fraud",
+    "canonical_text": "The 2020 presidential election was stolen through massive voter fraud and ballot harvesting",
+    "variations": [
+      "2020 election was rigged",
+      "Massive voter fraud",
+      "Ballot harvesting scheme",
+      "Election theft conspiracy"
+    ],
+    "first_detected": "2020-11-04",
+    "key_entities": ["2020 election", "stolen", "voter fraud", "ballot harvesting", "rigged"],
+    "evidence_against": "60+ court cases found no evidence of fraud. Multiple recounts confirmed results. Election officials from both parties certified results.",
+    "source_analysis": "Promoted by political figures despite lack of evidence, rejected by courts"
+  },
+  {
+    "id": "ukraine_biolabs_001",
+    "category": "geopolitical_disinfo",
+    "canonical_text": "US-funded biological weapons labs in Ukraine were developing COVID-19 and other viruses",
+    "variations": [
+      "Ukraine bioweapons labs",
+      "US biological weapons Ukraine", 
+      "COVID created in Ukraine labs",
+      "Pentagon bioweapons program"
+    ],
+    "first_detected": "2022-02-01",
+    "key_entities": ["Ukraine", "biological weapons", "labs", "COVID-19", "Pentagon"],
+    "evidence_against": "Labs conduct standard public health research. No evidence of weapons development. Transparent international cooperation.",
+    "source_analysis": "Russian propaganda to justify invasion, amplified by conspiracy theorists"
+  },
+  {
+    "id": "qanon_storm_001",
+    "category": "conspiracy_theory", 
+    "canonical_text": "A secret military intelligence operation called Q is fighting a global pedophile cabal",
+    "variations": [
+      "QAnon conspiracy theory",
+      "Q drops military intelligence",
+      "Global pedophile cabal",
+      "The Storm is coming"
+    ],
+    "first_detected": "2017-10-28",
+    "key_entities": ["QAnon", "Q drops", "military intelligence", "pedophile cabal", "storm"],
+    "evidence_against": "No evidence of Q identity or predictions. Failed predictions consistently. No evidence of global cabal.",
+    "source_analysis": "Anonymous posts on 4chan/8kun, no verifiable information"
+  },
+  {
+    "id": "chemtrails_001",
+    "category": "environmental_conspiracy",
+    "canonical_text": "Aircraft contrails are actually chemtrails used for weather modification and population control",
+    "variations": [
+      "Chemtrails weather control",
+      "Government spraying chemicals",
+      "Atmospheric aerosol injection",
+      "Contrails are chemtrails"
+    ],
+    "first_detected": "1996-01-01",
+    "key_entities": ["chemtrails", "contrails", "weather modification", "population control", "aircraft"],
+    "evidence_against": "Contrails are water vapor condensation. Atmospheric scientists explain the physics. No evidence of chemical spraying.",
+    "source_analysis": "Long-standing conspiracy theory, contradicts atmospheric science"
+  },
+  {
+    "id": "sandy_hook_hoax_001",
+    "category": "false_flag_conspiracy",
+    "canonical_text": "The Sandy Hook school shooting was a hoax staged by the government to promote gun control",
+    "variations": [
+      "Sandy Hook false flag",
+      "School shooting hoax",
+      "Crisis actors Sandy Hook",
+      "Government staged shooting"
+    ],
+    "first_detected": "2012-12-14",
+    "key_entities": ["Sandy Hook", "hoax", "false flag", "crisis actors", "gun control"],
+    "evidence_against": "Verified deaths and injuries. Multiple investigations confirmed shooting. Court cases against conspiracy theorists.",
+    "source_analysis": "Conspiracy theorist Alex Jones, caused harassment of families"
+  },
+  {
+    "id": "plandemic_001",
+    "category": "health_misinformation",
+    "canonical_text": "COVID-19 pandemic was planned by global elites to implement population control and economic reset",
+    "variations": [
+      "Plandemic conspiracy",
+      "COVID planned pandemic",
+      "Global elite population control",
+      "Great Reset conspiracy"
+    ],
+    "first_detected": "2020-03-15",
+    "key_entities": ["plandemic", "COVID-19", "global elites", "population control", "great reset"],
+    "evidence_against": "Pandemics are natural occurrences. Scientific evidence shows natural virus origin. No evidence of coordination.",
+    "source_analysis": "Spread through conspiracy theory networks, contradicts epidemiology"
+  },
+  {
+    "id": "vote_by_mail_001",
+    "category": "election_fraud",
+    "canonical_text": "Mail-in voting enables massive fraud and ballot harvesting that corrupts elections",
+    "variations": [
+      "Mail-in ballot fraud",
+      "Absentee voting corruption",
+      "Ballot harvesting schemes",
+      "Vote by mail insecure"
+    ],
+    "first_detected": "2020-04-01",
+    "key_entities": ["mail-in voting", "ballot fraud", "ballot harvesting", "absentee voting"],
+    "evidence_against": "States with mail voting show no higher fraud rates. Multiple security measures in place. Extensive auditing processes.",
+    "source_analysis": "Political messaging contradicts election security research"
+  },
+  {
+    "id": "hunter_laptop_001",
+    "category": "political_manipulation",
+    "canonical_text": "Hunter Biden's laptop contains evidence of massive corruption involving Joe Biden and foreign governments",
+    "variations": [
+      "Hunter Biden laptop scandal",
+      "Biden family corruption",
+      "Laptop from hell",
+      "Biden foreign business deals"
+    ],
+    "first_detected": "2020-10-14",
+    "key_entities": ["Hunter Biden", "laptop", "corruption", "Joe Biden", "foreign governments"],
+    "evidence_against": "Claims lack corroborating evidence. No evidence of Joe Biden involvement. Suspicious chain of custody.",
+    "source_analysis": "Story promoted by political operatives, limited verification"
+  },
+  {
+    "id": "adrenochrome_001",
+    "category": "conspiracy_theory",
+    "canonical_text": "Elite pedophiles harvest adrenochrome from children for anti-aging and psychoactive effects",
+    "variations": [
+      "Adrenochrome harvesting",
+      "Child blood drinking",
+      "Elite blood sacrifice",
+      "Adrenochrome conspiracy"
+    ],
+    "first_detected": "2018-01-01",
+    "key_entities": ["adrenochrome", "elite pedophiles", "children", "blood", "anti-aging"],
+    "evidence_against": "Adrenochrome is a simple oxidized adrenaline compound with no special properties. Can be synthesized in labs.",
+    "source_analysis": "QAnon-related conspiracy theory, no scientific basis"
+  },
+  {
+    "id": "george_floyd_001",
+    "category": "racial_manipulation",
+    "canonical_text": "George Floyd death was staged or faked to incite racial violence and destroy property",
+    "variations": [
+      "George Floyd hoax",
+      "Staged police killing",
+      "Crisis actor George Floyd",
+      "False flag racial incident"
+    ],
+    "first_detected": "2020-05-26",
+    "key_entities": ["George Floyd", "staged", "hoax", "crisis actor", "false flag"],
+    "evidence_against": "Medical examiner confirmed death by asphyxia. Video evidence clear. Officer convicted of murder.",
+    "source_analysis": "Spread by those seeking to minimize police accountability"
+  },
+  {
+    "id": "antivax_autism_001",
+    "category": "health_misinformation", 
+    "canonical_text": "Vaccines cause autism and the CDC is covering up the connection",
+    "variations": [
+      "Vaccines cause autism",
+      "MMR autism link",
+      "CDC vaccine cover-up",
+      "Vaccine injury autism"
+    ],
+    "first_detected": "1998-02-28",
+    "key_entities": ["vaccines", "autism", "CDC", "MMR", "cover-up"],
+    "evidence_against": "Numerous large-scale studies find no link. Original study was fraudulent and retracted. CDC data is transparent.",
+    "source_analysis": "Based on fraudulent 1998 study, continued by anti-vaccine activists"
+  },
+  {
+    "id": "covid_lab_leak_001",
+    "category": "geopolitical_disinfo",
+    "canonical_text": "COVID-19 was engineered in a Chinese lab and deliberately released as a bioweapon",
+    "variations": [
+      "COVID lab created bioweapon", 
+      "Wuhan lab engineered virus",
+      "China biological warfare",
+      "Engineered coronavirus weapon"
+    ],
+    "first_detected": "2020-01-31", 
+    "key_entities": ["COVID-19", "lab engineered", "bioweapon", "China", "Wuhan"],
+    "evidence_against": "Genetic analysis shows natural evolution. No evidence of engineering. Intelligence agencies found no bioweapon evidence.",
+    "source_analysis": "Mix of legitimate lab leak questions with unfounded bioweapon claims"
+  },
+  {
+    "id": "election_machines_001",
+    "category": "election_fraud",
+    "canonical_text": "Electronic voting machines can be easily hacked and votes changed remotely",
+    "variations": [
+      "Voting machine hacking",
+      "Electronic vote manipulation", 
+      "Remote voting fraud",
+      "Hackable election systems"
+    ],
+    "first_detected": "2004-11-01",
+    "key_entities": ["voting machines", "hacking", "electronic voting", "remote access", "manipulation"],
+    "evidence_against": "Voting systems are air-gapped. Paper backup systems. Extensive testing and certification. Post-election audits.",
+    "source_analysis": "Legitimate cybersecurity concerns exploited for fraud claims"
+  },
+  {
+    "id": "border_invasion_001",
+    "category": "immigration_fear",
+    "canonical_text": "Democrats are orchestrating an invasion at the southern border to replace American voters",
+    "variations": [
+      "Border invasion theory",
+      "Great replacement migration", 
+      "Democrat voter replacement",
+      "Orchestrated border crisis"
+    ],
+    "first_detected": "2018-10-01",
+    "key_entities": ["border invasion", "voter replacement", "Democrats", "southern border", "great replacement"],
+    "evidence_against": "Immigration patterns follow economic and political factors. No evidence of orchestrated voter scheme.",
+    "source_analysis": "White nationalist talking point adopted by mainstream politicians"
+  },
+  {
+    "id": "vaccine_infertility_001",
+    "category": "health_misinformation",
+    "canonical_text": "COVID vaccines cause infertility and pregnancy complications as part of population control",
+    "variations": [
+      "Vaccines cause infertility",
+      "COVID shot pregnancy risks",
+      "Population control vaccines",
+      "Vaccine sterilization program"
+    ],
+    "first_detected": "2020-12-01",
+    "key_entities": ["COVID vaccine", "infertility", "pregnancy", "population control", "sterilization"],
+    "evidence_against": "Large studies show no fertility effects. Pregnant women safely vaccinated. Birth rates normal in vaccinated populations.",
+    "source_analysis": "Spread by anti-vaccine activists, contradicts medical evidence"
+  },
+  {
+    "id": "media_fake_news_001",
+    "category": "media_manipulation",
+    "canonical_text": "Mainstream media is fake news controlled by globalist elites to manipulate public opinion",
+    "variations": [
+      "Fake news media conspiracy",
+      "Globalist media control",
+      "Mainstream media manipulation", 
+      "Elite media ownership"
+    ],
+    "first_detected": "2016-01-01",
+    "key_entities": ["fake news", "mainstream media", "globalist elites", "manipulation", "control"],
+    "evidence_against": "Media ownership is diverse. Journalistic standards and fact-checking exist. Independent verification available.",
+    "source_analysis": "Political rhetoric to discredit unfavorable coverage"
+  },
+  {
+    "id": "january_6_antifa_001",
+    "category": "false_flag_conspiracy", 
+    "canonical_text": "January 6th Capitol riot was a false flag operation conducted by Antifa and FBI agents",
+    "variations": [
+      "January 6 false flag",
+      "Antifa Capitol riot",
+      "FBI agent provocateurs",
+      "False flag insurrection"
+    ],
+    "first_detected": "2021-01-07",
+    "key_entities": ["January 6", "false flag", "Antifa", "FBI agents", "Capitol riot"],
+    "evidence_against": "Extensive video evidence shows Trump supporters. Court cases identify participants. FBI investigation confirmed.",
+    "source_analysis": "Attempt to deflect responsibility for Capitol attack"
+  },
+  {
+    "id": "climate_natural_cycles_001",
+    "category": "climate_denial",
+    "canonical_text": "Climate change is caused by natural solar cycles and variations, not human activity",
+    "variations": [
+      "Climate natural variation",
+      "Solar cycle climate change",
+      "Natural warming cycles",
+      "Sun causes global warming"
+    ],
+    "first_detected": "1990-01-01",
+    "key_entities": ["climate change", "natural cycles", "solar variations", "sun", "natural warming"],
+    "evidence_against": "Solar activity has been decreasing while temperatures rise. Human fingerprint clear in warming pattern.",
+    "source_analysis": "Fossil fuel industry talking point, contradicts climate science"
+  },
+  {
+    "id": "covid_survival_rate_001",
+    "category": "health_misinformation",
+    "canonical_text": "COVID-19 has a 99.97% survival rate making vaccines and restrictions unnecessary overreactions",
+    "variations": [
+      "COVID 99% survival rate",
+      "Pandemic overreaction",
+      "COVID not dangerous",
+      "High survival rate virus"
+    ],
+    "first_detected": "2020-04-15",
+    "key_entities": ["COVID-19", "survival rate", "99.97%", "overreaction", "unnecessary"],
+    "evidence_against": "Death rates higher than claimed. Long-term health effects significant. Healthcare system strain real.",
+    "source_analysis": "Misuses statistics to minimize pandemic severity"
+  },
+  {
+    "id": "ivermectin_suppression_001",
+    "category": "health_misinformation",
+    "canonical_text": "Ivermectin is being suppressed as a COVID cure because it threatens pharmaceutical profits",
+    "variations": [
+      "Ivermectin COVID cure",
+      "Pharma profit conspiracy",
+      "Suppressed COVID treatment",
+      "Horse paste controversy"
+    ],
+    "first_detected": "2020-08-01",
+    "key_entities": ["ivermectin", "COVID cure", "suppressed", "pharmaceutical profits", "conspiracy"],
+    "evidence_against": "Clinical trials show no benefit for COVID. FDA warns against off-label use. Serious side effects reported.",
+    "source_analysis": "Promoted by fringe doctors, contradicts medical consensus"
+  },
+  {
+    "id": "election_observers_001",
+    "category": "election_fraud",
+    "canonical_text": "Republican poll watchers were illegally excluded from observing vote counting enabling fraud",
+    "variations": [
+      "Poll watchers excluded",
+      "Blocked election observers",
+      "Vote counting in secret",
+      "Observer fraud prevention"
+    ],
+    "first_detected": "2020-11-04",
+    "key_entities": ["poll watchers", "excluded", "vote counting", "observers", "fraud"],
+    "evidence_against": "Poll watchers were present during counting. Court cases found no illegal exclusion. Video evidence available.",
+    "source_analysis": "False claims used to justify fraud allegations"
+  },
+  {
+    "id": "immigrant_crime_001",
+    "category": "immigration_fear",
+    "canonical_text": "Illegal immigrants commit crimes at much higher rates than citizens and threaten public safety",
+    "variations": [
+      "Immigrant crime wave",
+      "Illegal alien criminals",
+      "Border security crime",
+      "Immigration public safety"
+    ],
+    "first_detected": "2015-06-16", 
+    "key_entities": ["illegal immigrants", "crime rates", "public safety", "criminals", "citizens"],
+    "evidence_against": "Studies show immigrants commit crimes at lower rates than citizens. Crime statistics don't support claims.",
+    "source_analysis": "Anti-immigration rhetoric unsupported by crime data"
+  },
+  {
+    "id": "drag_queen_grooming_001",
+    "category": "lgbtq_fear",
+    "canonical_text": "Drag queen story hours and LGBTQ events are grooming children for sexual abuse",
+    "variations": [
+      "Drag queen grooming",
+      "LGBTQ child grooming", 
+      "Sexualizing children events",
+      "Predator story hours"
+    ],
+    "first_detected": "2019-06-01",
+    "key_entities": ["drag queens", "grooming", "children", "LGBTQ", "sexual abuse"],
+    "evidence_against": "No evidence linking drag events to abuse. Events are family-friendly reading programs.",
+    "source_analysis": "Anti-LGBTQ talking point, not supported by evidence"
+  },
+  {
+    "id": "carbon_dioxide_plant_food_001",
+    "category": "climate_denial",
+    "canonical_text": "Carbon dioxide is plant food that benefits the environment and crop growth",
+    "variations": [
+      "CO2 is plant food",
+      "Carbon dioxide benefits plants",
+      "CO2 good for environment",
+      "Plant fertilizer carbon"
+    ],
+    "first_detected": "2009-01-01",
+    "key_entities": ["carbon dioxide", "plant food", "benefits", "crop growth", "environment"],
+    "evidence_against": "While plants use CO2, higher levels cause heat stress, drought, and reduced nutrition. Net effects negative.",
+    "source_analysis": "Fossil fuel industry talking point, ignores broader climate impacts"
+  },
+  {
+    "id": "fauci_funded_wuhan_001",
+    "category": "health_misinformation",
+    "canonical_text": "Dr. Fauci funded gain-of-function research at Wuhan lab that created COVID-19",
+    "variations": [
+      "Fauci funded Wuhan lab",
+      "Gain of function COVID",
+      "Fauci created coronavirus",
+      "NIH Wuhan funding"
+    ],
+    "first_detected": "2020-04-17",
+    "key_entities": ["Fauci", "gain-of-function", "Wuhan lab", "funded", "created COVID"],
+    "evidence_against": "NIH funding was for general coronavirus research. No evidence linking to COVID-19 origin. Gain-of-function claims disputed.",
+    "source_analysis": "Mischaracterizes research funding to blame Fauci"
+  },
+  {
+    "id": "critical_race_theory_001",
+    "category": "educational_fear", 
+    "canonical_text": "Critical race theory is being taught in schools to make white children hate themselves and America",
+    "variations": [
+      "CRT in schools",
+      "Anti-white curriculum", 
+      "Teaching white guilt",
+      "Racist education theory"
+    ],
+    "first_detected": "2020-09-01",
+    "key_entities": ["critical race theory", "schools", "white children", "hate themselves", "America"],
+    "evidence_against": "CRT is graduate-level legal theory not taught in K-12. School curricula focus on historical facts.",
+    "source_analysis": "Mischaracterizes academic theory to oppose racial education"
+  },
+  {
+    "id": "election_dead_voters_001",
+    "category": "election_fraud",
+    "canonical_text": "Thousands of dead people voted in the 2020 election proving massive fraud",
+    "variations": [
+      "Dead voters fraud",
+      "Deceased voting 2020",
+      "Ghost voter fraud",
+      "Dead people ballots"
+    ],
+    "first_detected": "2020-11-05",
+    "key_entities": ["dead people", "voted", "2020 election", "fraud", "deceased"],
+    "evidence_against": "Investigation found clerical errors, not fraud. Dead voters claims debunked by election officials.",
+    "source_analysis": "Misinterpreted voter roll data used to claim fraud"
+  },
+  {
+    "id": "great_reset_001",
+    "category": "economic_conspiracy",
+    "canonical_text": "The World Economic Forum's Great Reset is a plan for global elite control and surveillance",
+    "variations": [
+      "Great Reset conspiracy",
+      "WEF global control",
+      "Elite surveillance plan",
+      "New World Order reset"
+    ],
+    "first_detected": "2020-06-01",
+    "key_entities": ["Great Reset", "World Economic Forum", "global elite", "control", "surveillance"],
+    "evidence_against": "Great Reset is economic recovery framework. Proposals are public and focus on sustainability.",
+    "source_analysis": "Conspiracy theory mischaracterizes public policy proposals"
+  },
+  {
+    "id": "vaccine_dna_001",
+    "category": "health_misinformation",
+    "canonical_text": "mRNA vaccines alter human DNA and change genetic code permanently",
+    "variations": [
+      "Vaccines alter DNA",
+      "mRNA genetic modification", 
+      "Gene therapy vaccines",
+      "DNA changing shots"
+    ],
+    "first_detected": "2020-11-01",
+    "key_entities": ["mRNA vaccines", "alter DNA", "genetic code", "permanently", "gene therapy"],
+    "evidence_against": "mRNA vaccines do not enter cell nucleus where DNA is stored. mRNA is quickly broken down by cells.",
+    "source_analysis": "Misunderstands basic molecular biology, spread by anti-vaccine activists"
+  },
+  {
+    "id": "election_signature_001",
+    "category": "election_fraud",
+    "canonical_text": "Mail-in ballot signature verification was illegally bypassed enabling fraudulent votes",
+    "variations": [
+      "Signature verification bypassed",
+      "Mail ballot fraud signatures",
+      "Illegal signature matching",
+      "Ballot verification failure"
+    ],
+    "first_detected": "2020-11-06",
+    "key_entities": ["signature verification", "bypassed", "mail-in ballots", "fraudulent votes", "illegal"],
+    "evidence_against": "Signature verification followed state laws. Rejection rates consistent with previous elections.",
+    "source_analysis": "Mischaracterizes normal ballot processing procedures"
+  },
+  {
+    "id": "transgender_ideology_001",
+    "category": "lgbtq_fear",
+    "canonical_text": "Transgender ideology is being forced on children to confuse them about gender",
+    "variations": [
+      "Trans ideology schools",
+      "Gender confusion children",
+      "Transgender indoctrination", 
+      "Forced gender ideology"
+    ],
+    "first_detected": "2021-03-01",
+    "key_entities": ["transgender ideology", "forced", "children", "gender confusion", "indoctrination"],
+    "evidence_against": "Gender identity is natural variation. Medical care follows established guidelines. No evidence of coercion.",
+    "source_analysis": "Anti-LGBTQ rhetoric targeting transgender youth"
+  },
+  {
+    "id": "hydroxychloroquine_001",
+    "category": "health_misinformation",
+    "canonical_text": "Hydroxychloroquine is an effective COVID treatment being suppressed for political reasons",
+    "variations": [
+      "HCQ COVID cure",
+      "Hydroxychloroquine suppressed",
+      "Political COVID treatment",
+      "HCQ conspiracy"
+    ],
+    "first_detected": "2020-03-19",
+    "key_entities": ["hydroxychloroquine", "COVID treatment", "suppressed", "political", "effective"],
+    "evidence_against": "Multiple studies show no benefit for COVID. Can cause dangerous heart problems. FDA revoked emergency use.",
+    "source_analysis": "Promoted by political figures despite medical evidence"
+  },
+  {
+    "id": "vaccine_magnetism_001",
+    "category": "health_misinformation",
+    "canonical_text": "COVID vaccines make people magnetic and attract metal objects to injection sites",
+    "variations": [
+      "Magnetic vaccine effects",
+      "Vaccine magnetism",
+      "Metal attraction shots",
+      "Magnetic injection sites"
+    ],
+    "first_detected": "2021-05-01",
+    "key_entities": ["COVID vaccines", "magnetic", "metal objects", "injection sites", "attract"],
+    "evidence_against": "No magnetic materials in vaccines. Videos show adhesive effects, not magnetism. Easily debunked.",
+    "source_analysis": "Viral social media hoax, no scientific basis"
+  },
+  {
+    "id": "election_ballot_harvesting_001",
+    "category": "election_fraud",
+    "canonical_text": "Democratic operatives engaged in illegal ballot harvesting to steal the election",
+    "variations": [
+      "Illegal ballot harvesting",
+      "Democrat ballot fraud",
+      "Ballot collection schemes",
+      "Harvested vote fraud"
+    ],
+    "first_detected": "2020-10-15",
+    "key_entities": ["ballot harvesting", "illegal", "Democratic operatives", "steal election", "fraud"],
+    "evidence_against": "Ballot collection follows state laws. No evidence of widespread illegal harvesting. Security measures in place.",
+    "source_analysis": "Mischaracterizes legal ballot assistance as fraud"
+  },
+  {
+    "id": "lab_animals_covid_001",
+    "category": "health_misinformation",
+    "canonical_text": "All animals in COVID vaccine trials died showing vaccines are deadly",
+    "variations": [
+      "Vaccine animal deaths",
+      "Lab animals died COVID",
+      "Vaccine trial deaths",
+      "Animal testing fatalities"
+    ],
+    "first_detected": "2020-12-15",
+    "key_entities": ["animals", "vaccine trials", "died", "deadly", "lab testing"],
+    "evidence_against": "Animal trials showed vaccine safety and efficacy. Standard protocols followed. Animals did not die from vaccines.",
+    "source_analysis": "False claim spread to discourage vaccination"
+  }
+]

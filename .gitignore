@@ -1,0 +1,23 @@
+*
+!.gitignore
+# Keep the production architecture PDF
+!production-architecture-plan.pdf
+
+# Keep the MVP folder and all its contents
+!mvp-propaganda-detector/
+!mvp-propaganda-detector/**
+
+# But ignore typical junk inside MVP
+mvp-propaganda-detector/__pycache__/
+mvp-propaganda-detector/.pytest_cache/
+mvp-propaganda-detector/*.pyc
+mvp-propaganda-detector/.env
+mvp-propaganda-detector/.venv/
+mvp-propaganda-detector/venv/
+mvp-propaganda-detector/.mypy_cache/
+mvp-propaganda-detector/.DS_Store
+mvp-propaganda-detector/propaganda_detector.db
+
+# Ignore Eisvogel template files
+eisvogel.latex
+Eisvogel-*
